@@ -1,4 +1,4 @@
-arr=[1,1,1,2,2,2,3,3]
+arr=[1,1,1,2,2,3]
 freq = {}
 for num in arr:
     if num in freq:
@@ -9,4 +9,4 @@ freq_val = list(freq.values())
 if len(freq_val) == len(set(freq_val)):
     print("True Unique")
 else:
-    print("False")
+    print("Duplicate Occurence Found")
