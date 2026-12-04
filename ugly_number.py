@@ -1,4 +1,4 @@
-n = 14  
+n = int(input("Enter a number to check if it is an ugly number: "))
 if n <= 0:
     print("False")
 for factor in [2,3,5]:
