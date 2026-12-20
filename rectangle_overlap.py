@@ -1,0 +1,11 @@
+r1x1 = int(input("Enter r1 x1"))
+r1x2 = int(input("Enter r1 x2"))
+r1y1 = int(input("Enter r1 y1"))
+r1y2 = int(input("Enter r1 y2"))
+r2x1 = int(input("Enter r2 x1"))
+r2x2 = int(input("Enter r2 x2"))
+r2y1 = int(input("Enter r2 y1"))
+r2y2 = int(input("Enter r2 y2"))
+if (r1x2 <= r2x1 or r1x1 >= r2x2 or r1y2 <= r2y1 or r1y1 >= r2y2):
+    print(False)
+print(True)
