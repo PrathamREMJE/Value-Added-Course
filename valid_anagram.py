@@ -1,5 +1,5 @@
-s = "anagram"
-t = "naagmar"
+s = input("Enter first string")
+t = input("Enter second string")
 s_freq = {}
 t_freq = {}
 for char in s:
@@ -15,4 +15,4 @@ for char in t:
 if s_freq == t_freq:
     print("Valid Anagram")
 else:
-    print("Not a valid anagram")
+    print("Not a Valid Anagram")
